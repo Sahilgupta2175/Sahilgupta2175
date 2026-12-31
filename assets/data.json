@@ -10,6 +10,17 @@
   },
   "posts": [
     {
+      "title": "Mastering TypeScript: Interfaces, Generics, Unions Explained",
+      "externalUrl": "https://sahilxdev.hashnode.dev/mastering-typescript-interfaces-generics-unions",
+      "readTime": "10 min read",
+      "createdAt": "2026-12-30T10:11:55.900Z",
+      "tags": [
+        "TypeScript",
+        "JavaScript",
+        "Web Development"
+      ]
+    },
+    {
       "title": "JWT Authentication in Node.js Explained Simply",
       "externalUrl": "https://sahilxdev.hashnode.dev/jwt-authentication-in-node-js-explained-simply",
       "readTime": "6 min read",
@@ -29,17 +40,6 @@
         "Node.js",
         "Express.js",
         "authentication"
-      ]
-    },
-    {
-      "title": "Where Do Uploaded Files Go? Storing and Serving Them in Express",
-      "externalUrl": "https://sahilxdev.hashnode.dev/store-and-serve-uploaded-files-express",
-      "readTime": "5 min read",
-      "createdAt": "2026-10-07T05:29:44.140Z",
-      "tags": [
-        "Node.js",
-        "Express.js",
-        "multer"
       ]
     }
   ],
@@ -291,7 +291,7 @@
         "language": "HTML"
       }
     },
-    "contributions": 1070,
+    "contributions": 1073,
     "calendar": [
       [
         "2025-12-28",
@@ -2130,8 +2130,13 @@
       ],
       [
         "2026-12-30",
-        0,
-        0
+        1,
+        1
+      ],
+      [
+        "2026-12-31",
+        2,
+        1
       ]
     ],
     "months": [
@@ -2146,8 +2151,8 @@
       114,
       377,
       130,
-      405
+      408
     ]
   },
-  "updatedAt": "2026-12-30T00:46:36.412Z"
+  "updatedAt": "2026-12-31T00:43:48.607Z"
 }
