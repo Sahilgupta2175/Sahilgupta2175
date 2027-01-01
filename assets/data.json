@@ -10,6 +10,28 @@
   },
   "posts": [
     {
+      "title": "How React Works Internally: Virtual DOM, Reconciliation, and Rendering",
+      "externalUrl": "https://sahilxdev.hashnode.dev/how-react-works-internally-virtual-dom-reconciliation-rendering",
+      "readTime": "23 min read",
+      "createdAt": "2026-12-31T07:53:23.865Z",
+      "tags": [
+        "react js",
+        "JavaScript",
+        "webdev"
+      ]
+    },
+    {
+      "title": "Why Does React Exist? Components, JSX, Props, State and Re-rendering Explained",
+      "externalUrl": "https://sahilxdev.hashnode.dev/react-fundamentals-components-jsx-state-re-rendering",
+      "readTime": "12 min read",
+      "createdAt": "2026-12-31T03:30:00.000Z",
+      "tags": [
+        "react js",
+        "JavaScript",
+        "webdev"
+      ]
+    },
+    {
       "title": "Mastering TypeScript: Interfaces, Generics, Unions Explained",
       "externalUrl": "https://sahilxdev.hashnode.dev/mastering-typescript-interfaces-generics-unions",
       "readTime": "10 min read",
@@ -18,28 +40,6 @@
         "TypeScript",
         "JavaScript",
         "Web Development"
-      ]
-    },
-    {
-      "title": "JWT Authentication in Node.js Explained Simply",
-      "externalUrl": "https://sahilxdev.hashnode.dev/jwt-authentication-in-node-js-explained-simply",
-      "readTime": "6 min read",
-      "createdAt": "2026-10-09T05:22:44.759Z",
-      "tags": [
-        "Node.js",
-        "Express",
-        "JWT"
-      ]
-    },
-    {
-      "title": "Sessions vs JWT vs Cookies: How Does a Server Remember You?",
-      "externalUrl": "https://sahilxdev.hashnode.dev/sessions-vs-jwt-vs-cookies-authentication",
-      "readTime": "6 min read",
-      "createdAt": "2026-10-08T04:53:52.788Z",
-      "tags": [
-        "Node.js",
-        "Express.js",
-        "authentication"
       ]
     }
   ],
@@ -291,7 +291,7 @@
         "language": "HTML"
       }
     },
-    "contributions": 1073,
+    "contributions": 1077,
     "calendar": [
       [
         "2025-12-28",
@@ -2135,12 +2135,16 @@
       ],
       [
         "2026-12-31",
-        2,
+        5,
+        1
+      ],
+      [
+        "2027-01-01",
+        1,
         1
       ]
     ],
     "months": [
-      4,
       2,
       2,
       2,
@@ -2151,8 +2155,9 @@
       114,
       377,
       130,
-      408
+      411,
+      1
     ]
   },
-  "updatedAt": "2026-12-31T00:43:48.607Z"
+  "updatedAt": "2027-01-01T00:50:37.327Z"
 }

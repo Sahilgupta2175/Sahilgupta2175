@@ -21,13 +21,13 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg"><img src="assets/h-activity-light.svg" width="100%" alt="Contribution activity"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg"><img src="assets/heatmap-light.svg" width="100%" alt="1073 contributions in the last year"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg"><img src="assets/heatmap-light.svg" width="100%" alt="1077 contributions in the last year"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-writing-dark.svg"><img src="assets/h-writing-light.svg" width="100%" alt="Writing"></picture>
 
-<a href="https://sahilxdev.hashnode.dev/mastering-typescript-interfaces-generics-unions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/commit-1-dark.svg"><img src="assets/commit-1-light.svg" width="100%" alt="Mastering TypeScript: Interfaces, Generics, Unions Explained (10 min read)"></picture></a>
-<a href="https://sahilxdev.hashnode.dev/jwt-authentication-in-node-js-explained-simply"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/commit-2-dark.svg"><img src="assets/commit-2-light.svg" width="100%" alt="JWT Authentication in Node.js Explained Simply (6 min read)"></picture></a>
-<a href="https://sahilxdev.hashnode.dev/sessions-vs-jwt-vs-cookies-authentication"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/commit-3-dark.svg"><img src="assets/commit-3-light.svg" width="100%" alt="Sessions vs JWT vs Cookies: How Does a Server Remember You? (6 min read)"></picture></a>
+<a href="https://sahilxdev.hashnode.dev/how-react-works-internally-virtual-dom-reconciliation-rendering"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/commit-1-dark.svg"><img src="assets/commit-1-light.svg" width="100%" alt="How React Works Internally: Virtual DOM, Reconciliation, and Rendering (23 min read)"></picture></a>
+<a href="https://sahilxdev.hashnode.dev/react-fundamentals-components-jsx-state-re-rendering"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/commit-2-dark.svg"><img src="assets/commit-2-light.svg" width="100%" alt="Why Does React Exist? Components, JSX, Props, State and Re-rendering Explained (12 min read)"></picture></a>
+<a href="https://sahilxdev.hashnode.dev/mastering-typescript-interfaces-generics-unions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/commit-3-dark.svg"><img src="assets/commit-3-light.svg" width="100%" alt="Mastering TypeScript: Interfaces, Generics, Unions Explained (10 min read)"></picture></a>
 
 <sub><a href="https://sahilxdev.hashnode.dev">git log --all → read every post on Hashnode</a></sub>
 
@@ -35,6 +35,6 @@
 
 <a href="https://sahilgupta.tech">sahilgupta.tech</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/sahil-gupta-35199620a/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://sahilxdev.hashnode.dev">Hashnode</a> &nbsp;·&nbsp; <a href="https://peerlist.io/sahilgupta2175">Peerlist</a> &nbsp;·&nbsp; <a href="mailto:guptasahil2175@gmail.com">Email</a>
 
-<sub>Synced Thu, 31 Dec 2026 00:43 UTC from my portfolio's admin panel, Hashnode and the GitHub API.</sub>
+<sub>Synced Fri, 01 Jan 2027 00:50 UTC from my portfolio's admin panel, Hashnode and the GitHub API.</sub>
 
 </div>
