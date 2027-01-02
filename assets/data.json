@@ -10,6 +10,17 @@
   },
   "posts": [
     {
+      "title": "React Hooks Masterclass: useState, useEffect, and Custom Hooks",
+      "externalUrl": "https://sahilxdev.hashnode.dev/react-hooks-usestate-useeffect-custom-hooks",
+      "readTime": "9 min read",
+      "createdAt": "2027-01-01T14:24:54.715Z",
+      "tags": [
+        "react js",
+        "JavaScript",
+        "webdev"
+      ]
+    },
+    {
       "title": "How React Works Internally: Virtual DOM, Reconciliation, and Rendering",
       "externalUrl": "https://sahilxdev.hashnode.dev/how-react-works-internally-virtual-dom-reconciliation-rendering",
       "readTime": "23 min read",
@@ -29,17 +40,6 @@
         "react js",
         "JavaScript",
         "webdev"
-      ]
-    },
-    {
-      "title": "Mastering TypeScript: Interfaces, Generics, Unions Explained",
-      "externalUrl": "https://sahilxdev.hashnode.dev/mastering-typescript-interfaces-generics-unions",
-      "readTime": "10 min read",
-      "createdAt": "2026-12-30T10:11:55.900Z",
-      "tags": [
-        "TypeScript",
-        "JavaScript",
-        "Web Development"
       ]
     }
   ],
@@ -2142,6 +2142,11 @@
         "2027-01-01",
         1,
         1
+      ],
+      [
+        "2027-01-02",
+        0,
+        0
       ]
     ],
     "months": [
@@ -2159,5 +2164,5 @@
       1
     ]
   },
-  "updatedAt": "2027-01-01T00:50:37.327Z"
+  "updatedAt": "2027-01-02T00:44:27.241Z"
 }
